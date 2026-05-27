@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Subscribe | The Ledger</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter+Tight:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <meta name="description" content="Subscribe to The Ledger premium dossier updates." />
+</head>
+
+<body>
+
+  <div class="theme-ambient" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- ===========================
+       HEADER PREMIUM
+  ============================ -->
+  <header class="masthead" role="banner">
+    <div class="masthead-inner container header-editorial">
+
+      <div class="header-top">
+        <div class="brand-center">
+          <div class="brand-mark">TL</div>
+          <div class="brand-text-block">
+            <span class="brand-kicker">Stay informed</span>
+            <h1 class="brand-title">The Ledger</h1>
+            <p class="brand-subtitle">Subscribe to updates</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button id="dark-toggle-6" class="icon-btn" aria-label="Toggle dark mode">🌓</button>
+        </div>
+      </div>
+
+      <div class="header-strip">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+          <button id="hamburger-6" class="hamburger icon-btn" aria-label="Open menu">☰</button>
+          <ul class="nav-list">
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="subscribe.html" class="active">Subscribe</a></li>
+          </ul>
+        </nav>
+      </div>
+
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <ul>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="subscribe.html">Subscribe</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===========================
+       HERO PREMIUM
+  ============================ -->
+  <section class="hero-article container">
+    <figure class="hero-article-media">
+      <img src="https://c1.wallpaperflare.com/preview/1021/862/549/newspaper-le-monde-background-old.jpg" alt="Newsletter and updates" loading="lazy" />
+      <div class="hero-article-tag">Stay connected</div>
+    </figure>
+
+    <div class="hero-article-content">
+      <h2 class="hero-article-title">Subscribe to The Ledger</h2>
+      <p class="hero-article-lede">
+        Receive updates, summaries, and exclusive classroom material from our investigative dossier.
+        No spam. just clear, structured insights.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===========================
+       SUBSCRIBE FORM — PREMIUM LAYOUT
+  ============================ -->
+  <main class="container subscribe-page premium-article">
+
+    <section class="subscribe-panel-modern">
+
+      <!-- LEFT SIDE — IMAGE + TEXT -->
+      <div class="subscribe-visual">
+        <img src="./images/image_site1.png" alt="Subscribe illustration" loading="lazy" />
+        <div class="subscribe-visual-caption">
+          Join hundreds of students following the Northern Rock dossier.
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE — FORM -->
+      <div class="subscribe-form-wrapper">
+
+        <h2 class="section-title">Join the newsletter</h2>
+        <p class="section-subtitle">
+          Get structured updates, classroom notes, and new chapter releases.
+        </p>
+
+        <form id="realistic-subscribe" class="subscribe-form" onsubmit="return false;">
+
+          <div class="form-grid">
+
+            <div class="form-field">
+              <label for="full-name">Full name</label>
+              <input id="full-name" type="text" placeholder="Your full name" required />
+            </div>
+
+            <div class="form-field">
+              <label for="email-address">Email address</label>
+              <input id="email-address" type="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="region">Region</label>
+              <select id="region">
+                <option value="">Select region</option>
+                <option>UK</option>
+                <option>Europe</option>
+                <option>North America</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-checkbox">
+              <input id="consent" type="checkbox" />
+              <label for="consent">I agree to receive occasional emails</label>
+            </div>
+
+          </div>
+
+          <div class="form-actions-modern">
+            <button id="fake-submit" class="btn primary" type="submit">Subscribe</button>
+            <button id="send-mail" class="btn outline" type="button">Send via email</button>
+          </div>
+
+          <p class="muted small">
+           
+          </p>
+
+        </form>
+
+        <!-- SUCCESS MESSAGE -->
+        <div id="subscribe-result" class="subscribe-result" aria-hidden="true">
+          <div class="result-check">✓</div>
+          <h3>Subscription simulated</h3>
+          <p>
+            Thank you — a simulated confirmation has been recorded locally.
+            Use “Send via email” to notify the editor manually.
+          </p>
+          <a href="index.html" class="btn outline">Back to home</a>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ===========================
+       FOOTER PREMIUM
+  ============================ -->
+  <footer class="site-footer enhanced-footer">
+
+    <div class="footer-bg-texture"></div>
+
+    <div class="footer-container">
+
+      <div class="footer-col">
+        <div class="footer-logo">
+          <div class="footer-logo-icon">TL</div>
+          <div class="footer-logo-text">The Ledger</div>
+        </div>
+        <p class="footer-text">
+          A project exploring the 2008 financial crisis.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-subtitle">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="subscribe.html">Subscribe</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-subtitle">Project Authors</h4>
+        <p class="footer-text">
+          Website created by:<br>
+          <strong>Timothée Rodrigues</strong><br>
+          <strong>Gabriel Majek</strong><br>
+          <strong>Victor Norreel</strong><br>
+          <strong>Sebastien Saffré</strong><br>
+        </p>
+      </div>
+
+    </div>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <div class="footer-bottom">
+      <p>© 2026 The Ledger | Student Journalism Project</p>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
